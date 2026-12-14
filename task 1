@@ -1,0 +1,90 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>مكتبه الحى</title>
+</head>
+<body dir="rtl">
+<h1>مكتبه الحى</h1>
+<p>اقرا,استعير,واتعلم معنا</p>
+<ul>
+ <li><a herf="#">الرئيسيه</a></li>
+  <li><a href="#">الكتب</a>
+    <li><a href="#">الفعاليات</a></li>
+  <li><a href="#">اشترك معنا</a></li>
+</ul>
+<h2>عن المكتبه</h2>
+مكتبه الحى عامه صغيرة اتاسست عام 2015 عشان تكون مكان هادى
+</p>
+<h1> خدماتنا</h1>
+<h2> ايه اللى بنقدمه</h2>
+<li>استعارة الكتب لمدة اسبوع</li>
+<li>قاعه قراءة هادئه</li>
+<li>نادى كتاب اسبوعى</li>
+<li>ورش حكى للاطفال</li>
+<h3>ازاى اتسعير كتاب</h3>
+<ol>
+<li>اشتراك فى المكتبه من صفحه <a href="#">اشترك معنا</a></li>
+<li>استلم كارت العضويه من المكتب </li>
+<li>اختار اللى عاجبك</li>
+</ol>
+<h3>اقسام الكتب</h3>
+<ul>
+  <li>الاداب</li>
+  <ul>روايات</ul>
+  <ul>شعر</ul>
+  <ul>قصص قصيرة</ul>
+  <li>العلوم</li>
+  <ul>فيزياء وفلك</ul>
+  <li>الاطفال</li>
+  <ul>كتب تلوين</ul>
+</ul>
+<h4>مصطلحات مهمه</h4>
+<ul>استعارة</ul>
+<p>انك تاخد الكتاب للبيت لمدة اسبوعين</p>
+<ul>تجديد</ul>
+<p>انك تمد مدة الاستعارة اسبوع كمان لو محدش طالب الكتاب</p>
+<ul>غرامه تاخير</ul>
+<p>مبلغ بسيط بتدفعه</p>
+<h1>الكتب المتاحه</h1>
+<table border="5" width="25" align="center" cellpading="4">
+<tr>
+<td align="center">اسم الكتاب</td>
+<td align="center">المؤلف</td>
+<td align="center" >القسم</td>
+<td align="center">الحاله</td>
+</tr>
+<tr>
+<th align="center" colspan="1">الايام</th>
+<th align="center" colspan="2">طه حسين</th>
+<th align="center" colspan="3">سيرة متاح</th>
+</tr>
+<td align="center" rowspan="5">زقاق المدق</td>
+<td align=" center" rowspan="6">نجيب محفوظ</td>
+<td align="center" rowspan="7">روايه</td>
+<td align="center" rowspan="8">مستعار</td>
+</table>
+<div>
+<img src="logo-dark.png" width="30" height="100" alt="رجال فى الشمس"
+<img src="https://techsexperts.com/library-site/images/book-2.svg"
+<img src="https://techsexperts.com/library-site/images/book-3.svg"
+</div>
+<h1>جوله فى المكتبه</h1>
+<a href="youtube">https://youtu.be/0lGg5lB39HA?si=UfXLDdLW_F-0b8Aq></a>
+<li>الفعاليات</li>
+<p>
+  كل اسبوع عندنا فعاليات للكبار
+</p>
+<ul>
+  <li>السبت:نادى الكتاب الساعه  6 مساء</li>
+<li>الثلاثاء: ورشه حكى للاطفال الساعه 4 عصرا</li>
+</ul>
+<h3>اسئله شائعه..</h3>
+<ul>
+&#9664; هل الاشتراك بفلوس؟
+&#9664;اقدر استعير كام كتاب مرة واحدة؟
+</ul>
+<h3>تواصل معانا</h3>
+<p> العنوان:12 شارع المدارس الحى الاول</p>
+<p> المواعيد :كل يوم ماعدا الجمعه من 10 الى 8</p>
+</body>
+</html>
