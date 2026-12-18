@@ -7,7 +7,7 @@
 <h1>مكتبه الحى</h1>
 <p>اقرا,استعير,واتعلم معنا</p>
 <ul>
- <li><a herf="#">الرئيسيه</a></li>
+  <li><a href="#">الرئيسيه</a></li>
   <li><a href="#">الكتب</a>
     <li><a href="#">الفعاليات</a></li>
   <li><a href="#">اشترك معنا</a></li>
@@ -46,27 +46,36 @@
 <ul>غرامه تاخير</ul>
 <p>مبلغ بسيط بتدفعه</p>
 <h1>الكتب المتاحه</h1>
-<table border="5" width="25" align="center" cellpading="4">
+<p align="center">احدث كتب فى المكتبه</p>
+<table width="90%" align="center">
 <tr>
-<td align="center">اسم الكتاب</td>
+<td align="right">اسم الكتاب</td>
 <td align="center">المؤلف</td>
 <td align="center" >القسم</td>
 <td align="center">الحاله</td>
 </tr>
 <tr>
-<th align="center" colspan="1">الايام</th>
-<th align="center" colspan="2">طه حسين</th>
-<th align="center" colspan="3">سيرة متاح</th>
+<td align="center">الايام</td>
+<td align="right">طه حسين</td>
+<td align="center">سيرة</td>
+<td align="center">متاح</td>
 </tr>
-<td align="center" rowspan="5">زقاق المدق</td>
-<td align=" center" rowspan="6">نجيب محفوظ</td>
-<td align="center" rowspan="7">روايه</td>
-<td align="center" rowspan="8">مستعار</td>
+<tr>
+<td align="right">زقاق المدق</td>
+<td align=" center">نجيب محفوظ</td>
+<td align="center">روايه</td>
+<td align="center">مستعار</td>
+</tr>
+<tr>
+  <td >بين القصرين</td>
+<td>نجيب محفوظ</td>
+<td>روايه</td>
+<td> متاح</td>
+</tr>
 </table>
+<p align="lift">6:كتب اجمالى الكتب فى الجدول</p>
 <div>
-<img src="logo-dark.png" width="30" height="100" alt="رجال فى الشمس"
-<img src="https://techsexperts.com/library-site/images/book-2.svg"
-<img src="https://techsexperts.com/library-site/images/book-3.svg"
+<img src="https://techsexperts.com/library-site/images/book-1.svg"logo-dark.png" width="80" height="100" alt="رجال فى الشمس"
 </div>
 <h1>جوله فى المكتبه</h1>
 <a href="youtube">https://youtu.be/0lGg5lB39HA?si=UfXLDdLW_F-0b8Aq></a>

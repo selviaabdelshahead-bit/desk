@@ -1,0 +1,23 @@
+*{
+padding: 40px;
+margin: 0;
+box-sizing: border-box;
+text-align:center;
+}
+h2{
+aspect-ratio: 1;
+    width: 100%;
+    padding: 3px;
+    background-color: blue;
+    border-radius: 30px;
+
+}
+p{
+align-items: center;
+}
+div{
+width:50% ;
+}
+
+
+}
