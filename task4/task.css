@@ -1,9 +1,11 @@
 *{padding: 0; 
     margin: 0;
 }
+
 .CARD{
 padding: 20px;
-
+text-align: center;
+background-color: white;
 box-shadow:0 4px 8px;
 margin-bottom:20px;
 }
@@ -21,10 +23,9 @@ font-family: Arial, Helvetica, sans-serif;
 background-color: white;
 text-align: center;
 padding:25px;
-borde
 }
 h1{
-color: chocolate;
+color:chocolate;
 font-size: 25px;
 margin-bottom: 5px;
 font-size: 20px;
@@ -37,7 +38,7 @@ font-style:normal;
 }
 .book-card{
 background-color: white;
-pading: 20px;
+padding: 20px;
 margin-bottom:20px;
 border-radius: 10px;
 box-shadow: 0 4px 8px;
